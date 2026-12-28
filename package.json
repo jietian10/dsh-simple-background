@@ -1,0 +1,54 @@
+{
+  "name": "@local/dsh-simple-background",
+  "version": "1.0.0",
+  "private": true,
+  "description": "给整个 DeepSeek Harness 界面换上本地图片背景，可分别调整整体、左/右侧边栏和输入框的不透明度。",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "background",
+    "wallpaper",
+    "theme",
+    "opacity"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitee.com/jietian10/dsh-simple-background.git"
+  },
+  "homepage": "https://gitee.com/jietian10/dsh-simple-background#readme",
+  "bugs": {
+    "url": "https://gitee.com/jietian10/dsh-simple-background/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

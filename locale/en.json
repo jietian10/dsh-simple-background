@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Simple background",
+    "description": "Use one local image as the background of the entire interface, with a single opacity slider. The image and settings stay on this device; open Settings → Background to use it. Disabling the plugin restores the default interface."
+  }
+}

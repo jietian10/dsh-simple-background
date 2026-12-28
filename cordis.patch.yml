@@ -1,0 +1,3 @@
+- insert:
+    - id: simple-background
+      name: '@local/dsh-simple-background'
