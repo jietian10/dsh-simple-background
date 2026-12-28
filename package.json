@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-simple-background",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "给整个 DeepSeek Harness 界面换上本地图片背景，可分别调整整体、左/右侧边栏和输入框的不透明度。",
   "type": "module",

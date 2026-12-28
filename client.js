@@ -142,6 +142,8 @@ html.dsb-has-bg [aria-modal="true"] {
   --dsw-alias-button-elevated-fill: rgb(var(--dsb-rgb-elevated)) !important;
   --dsw-alias-button-floating-hover: rgb(var(--dsb-rgb-elevated)) !important;
   --dsw-specific-bubble: rgb(var(--dsb-rgb-bubble)) !important;
+  --dsw-alias-markdown-code-block: rgb(var(--dsb-rgb-layer1)) !important;
+  --dsw-alias-markdown-code-block-banner: rgb(var(--dsb-rgb-layer1)) !important;
 }
 
 /* The turn's changed-files / deliverables cards are content surfaces, not
@@ -711,6 +713,8 @@ html.dsb-has-bg .dsb-center-scope [data-composer-card] {
       old.center.style.removeProperty('--dsw-alias-card-fill');
       old.center.style.removeProperty('--dsw-alias-card-fill-hover');
       old.center.style.removeProperty('--dsw-alias-markdown-inline-code');
+      old.center.style.removeProperty('--dsw-alias-markdown-code-block');
+      old.center.style.removeProperty('--dsw-alias-markdown-code-block-banner');
       old.center.style.removeProperty('--dsw-specific-bubble');
       old.center.style.removeProperty('--dsw-specific-input-major');
       old.center.style.removeProperty('border-top-left-radius');
@@ -752,6 +756,8 @@ html.dsb-has-bg .dsb-center-scope [data-composer-card] {
       parts.center.style.setProperty('--dsw-alias-card-fill', 'rgba(var(--dsb-rgb-layer1), 0.45)');
       parts.center.style.setProperty('--dsw-alias-card-fill-hover', 'rgba(var(--dsb-rgb-layer1), 0.62)');
       parts.center.style.setProperty('--dsw-alias-markdown-inline-code', 'rgba(var(--dsb-rgb-layer1), 0.38)');
+      parts.center.style.setProperty('--dsw-alias-markdown-code-block', 'rgba(var(--dsb-rgb-layer1), 0.42)');
+      parts.center.style.setProperty('--dsw-alias-markdown-code-block-banner', 'rgba(var(--dsb-rgb-layer1), 0.55)');
       parts.center.style.setProperty('--dsw-specific-bubble', 'rgba(var(--dsb-rgb-bubble), 0.45)');
       parts.center.style.setProperty('--dsw-specific-input-major', 'rgba(var(--dsb-rgb-input), var(--dsb-alpha-input))');
       parts.center.style.setProperty('border-top-left-radius', '0px');
