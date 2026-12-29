@@ -4,9 +4,13 @@
 
 ## 安装
 
-- **应用内（推荐）**：打开「插件 → 添加插件」，输入仓库地址 `https://gitee.com/jietian10/dsh-simple-background.git`，安装并按提示启用。
-- **DSH CLI**：`dsh plugin --profile desktop add https://gitee.com/jietian10/dsh-simple-background.git`
-- **离线安装**：`git clone https://gitee.com/jietian10/dsh-simple-background.git` 后，把克隆下来的目录路径填进「插件 → 添加插件」。
+- **npm（推荐）**：打开「插件 → 添加插件」，输入 `dsh-simple-background`（或固定版本 `dsh-simple-background@1.0.1`），安装并按提示启用。npm 包页面：<https://www.npmjs.com/package/dsh-simple-background>
+- **DSH CLI**：`dsh plugin --profile desktop add dsh-simple-background`
+- **GitHub / Gitee 源码**：
+  - GitHub：<https://github.com/jietian10/dsh-simple-background>
+  - Gitee：<https://gitee.com/jietian10/dsh-simple-background>
+  - 在「插件 → 添加插件」中填 `https://github.com/jietian10/dsh-simple-background.git` 或 `https://gitee.com/jietian10/dsh-simple-background.git` 也可安装。
+- **离线安装**：`git clone https://github.com/jietian10/dsh-simple-background.git`（或 Gitee 仓库）后，把克隆下来的目录路径填进「插件 → 添加插件」。
 
 仓库内已是可直接加载的预构建文件，安装时不需要构建，也不会运行任何安装脚本。
 
@@ -51,7 +55,13 @@
 - `cordis.patch.yml`：bundle 安装补丁
 - `locale/`：中英文插件元信息
 
-修改 `client.js` 后在 DSH 插件页重新启用插件即可热重载；`node --check client.js` 可做语法校验。
+开发时可用本地目录安装（link）到 DSH：修改 `client.js` 后在插件页重新启用即可热重载。`node --check index.js && node --check client.js` 可做语法校验；`npm pack --dry-run` 可查看发布包内的文件清单。
+
+## 相关链接
+
+- npm：<https://www.npmjs.com/package/dsh-simple-background>
+- GitHub：<https://github.com/jietian10/dsh-simple-background>
+- Gitee：<https://gitee.com/jietian10/dsh-simple-background>
 
 ## 许可证
 

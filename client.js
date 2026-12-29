@@ -1,12 +1,12 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-simple-background',
+  id: 'dsh-simple-background',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
 
     const NS = 'simple-background';
     const SECTION_ID = 'simple-background';
-    const PLUGIN_ID = '@local/dsh-simple-background';
+    const PLUGIN_ID = 'dsh-simple-background';
     const STORAGE_KEY = 'dsh-simple-background.settings.v1';
     const DB_NAME = 'dsh-simple-background';
     const DB_STORE = 'files';

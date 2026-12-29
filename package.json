@@ -1,9 +1,11 @@
 {
-  "name": "@local/dsh-simple-background",
+  "name": "dsh-simple-background",
   "version": "1.0.1",
-  "private": true,
-  "description": "给整个 DeepSeek Harness 界面换上本地图片背景，可分别调整整体、左/右侧边栏和输入框的不透明度。",
+  "description": "DSH 极简背景图插件：上传一张本地图片作为整个 DeepSeek Harness 界面的背景，可分别调整整体、左/右侧边栏和输入框的不透明度。 A minimal DSH plugin that sets a local image as the full-interface background, with separate opacity controls for the main area, left/right sidebars and the input box.",
   "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "author": "jietian10",
   "license": "MIT",
   "keywords": [
     "dsh",
@@ -12,15 +14,16 @@
     "background",
     "wallpaper",
     "theme",
-    "opacity"
+    "opacity",
+    "simple-background"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://gitee.com/jietian10/dsh-simple-background.git"
+    "url": "git+https://github.com/jietian10/dsh-simple-background.git"
   },
-  "homepage": "https://gitee.com/jietian10/dsh-simple-background#readme",
+  "homepage": "https://github.com/jietian10/dsh-simple-background#readme",
   "bugs": {
-    "url": "https://gitee.com/jietian10/dsh-simple-background/issues"
+    "url": "https://github.com/jietian10/dsh-simple-background/issues"
   },
   "exports": {
     ".": "./index.js",
